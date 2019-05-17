@@ -50,6 +50,13 @@ Ejemplo de ejercicio de acción del campo eléctrico sobre cargas:
 En el debe introducir los siguientes valores: posición de las partículas y el lugar donde actúa el campo, el valor de las dos cargas 
 ![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(12).png)
 
+Ejemplo de ejercicio de Ley de Gauss:
+
+Primero el usuario debe de escoger la superficie que genera el campo(Esfera o Conductor de longitud infinita o plano infinito) una vez seleccionado, introduce los valores que le indique el ejercicio. A continuación tenemos un ejemplo si la opción escogida fue el Esfera:
+
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(14).png)
+
+##### 2. Opción de Distribución discreta y continua de cargas:
 
 ## * Funciones utilizadas:
   En este programa se han implementado un gran número de fuciones, de las cuales se explicaran las mas importantes que son:
