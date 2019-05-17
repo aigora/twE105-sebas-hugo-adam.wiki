@@ -110,6 +110,12 @@ Primero el usuario debe de escoger el lugar donde desea conocer su potencia (Res
 
 ![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(33).png)
 
+Ejemplo de circuitos RC:
+
+Primero el usuario debe de escoger el tipo de circuito que desea , después debe de colocar el valor del voltaje de la fuente, de las resistencias y de las capacidades dependiendo del circuito.
+
+
+
 
 ## * Funciones utilizadas:
   En este programa se han implementado un gran número de fuciones, de las cuales se explicaran las mas importantes que son:
