@@ -104,6 +104,13 @@ Primero el usuario debe de escoger que desea calcular(Resistencia o Intensidad o
 
 ![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(31).png)
 
+Ejemplo de Potencia en los circuitos:
+
+Primero el usuario debe de escoger el lugar donde desea conocer su potencia (Resistencia o Conductor o FEM) una vez seleccionado introduce los valores que le indique el ejercicio. A continuación tenemos un ejemplo si la opción escogida fue el resistencia:
+
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(33).png)
+
+
 ## * Funciones utilizadas:
   En este programa se han implementado un gran número de fuciones, de las cuales se explicaran las mas importantes que son:
 ####  1. Vector unitario y distancias:
