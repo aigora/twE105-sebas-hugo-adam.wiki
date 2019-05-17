@@ -92,6 +92,18 @@ Primero se introducen el número de cargas, luego se indica la posición de cada
 
 ![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(27).png)
 
+##### 4. Opción Capacidad:
+
+Al volver al menú inicial se escogió el 4.
+
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(29).png)
+
+Ejemplo de resistencia y Ley de Ohm:
+
+Primero el usuario debe de escoger que desea calcular(Resistencia o Intensidad o Voltaje) una vez seleccionado introduce los valores que le indique el ejercicio. A continuación tenemos un ejemplo si la opción escogida fue el resistencia: 
+
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(31).png)
+
 ## * Funciones utilizadas:
   En este programa se han implementado un gran número de fuciones, de las cuales se explicaran las mas importantes que son:
 ####  1. Vector unitario y distancias:
