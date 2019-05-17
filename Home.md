@@ -1,4 +1,4 @@
-Welcome to the twE105-sebas-hugo-adam wiki!
+Welcome to the twE105-sebas-hugo wiki!
 ## *Explicación general del trabajo
  En este trabajo realizamos un programa que permite facilitar los cálculos de algunos de los temas de la asignatura de Física II, entre algunos de los temas de esta asignatura podemos encontrar Distribuciones discretas y continuas de cargas, Potencial eléctrico, Capacidad y Corriente eléctrica y circuitos.      
 ## * Las funcionalidades de este programa.
