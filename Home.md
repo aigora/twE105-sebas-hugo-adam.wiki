@@ -86,6 +86,12 @@ Primero el usuario debe de escoger que desea calcular(Capacidad o Carga o Voltaj
 
 ![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(25).png)
 
+Ejemplo de Almacenamiento de energía eléctrica:
+
+Primero se introducen el número de cargas, luego se indica la posición de cada una de las cargas y el lugar donde se desea calcular la energía, indicar la capacidad del condensador y el valor de las cargas indicadas.
+
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(27).png)
+
 ## * Funciones utilizadas:
   En este programa se han implementado un gran número de fuciones, de las cuales se explicaran las mas importantes que son:
 ####  1. Vector unitario y distancias:
