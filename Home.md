@@ -26,6 +26,12 @@ Welcome to the twE105-sebas-hugo wiki!
  Esta opción le permite cerrar el programa al usuario , esta opción solo se encuentra en el menú principal del programa.  
 
 ## * Tutorial:
+Menú Principal:
+
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(6).png)
+
+Se pulso 1)
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(2).png)
 
 ## * Funciones utilizadas:
   En este programa se han implementado un gran número de fuciones, de las cuales se explicaran las mas importantes que son:
