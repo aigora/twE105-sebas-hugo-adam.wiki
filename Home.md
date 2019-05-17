@@ -45,7 +45,11 @@ Primero el usuario debe de escoger que desea calcular(Campo o Carga o Fuerza) un
 
 ![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(10).png)
 
-Ejemplo de ejercicio de :
+Ejemplo de ejercicio de acción del campo eléctrico sobre cargas:
+
+En el debe introducir los siguientes valores: posición de las partículas y el lugar donde actúa el campo, el valor de las dos cargas 
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(12).png)
+
 
 ## * Funciones utilizadas:
   En este programa se han implementado un gran número de fuciones, de las cuales se explicaran las mas importantes que son:
