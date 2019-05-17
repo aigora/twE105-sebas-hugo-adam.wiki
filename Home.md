@@ -26,12 +26,26 @@ Welcome to the twE105-sebas-hugo wiki!
  Esta opción le permite cerrar el programa al usuario , esta opción solo se encuentra en el menú principal del programa.  
 
 ## * Tutorial:
-Menú Principal:
+#####     Menú Principal:
 
 ![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(6).png)
 
-Se pulso 1)
+##### 1. Opción de Distribución discreta y continua de cargas: 
+ 
 ![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(2).png)
+
+Ejemplo de ejercicio de Ley de Coulomb:
+
+En el debe introducir los siguientes valores: posición de las partículas y el lugar donde desee saber la fuerza, el valor de las tres cargas (Dos cargas que generan la fuerza y una de prueba). 
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(8).png)
+
+Ejemplo de ejercicio de Campo Eléctrico:
+
+Primero el usuario debe de escoger que desea calcular(Campo o Carga o Fuerza) una vez seleccionado introduce los valores que le indique el ejercicio. A continuación tenemos un ejemplo si la opción escogida fue el campo: 
+
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(10).png)
+
+Ejemplo de ejercicio de :
 
 ## * Funciones utilizadas:
   En este programa se han implementado un gran número de fuciones, de las cuales se explicaran las mas importantes que son:
