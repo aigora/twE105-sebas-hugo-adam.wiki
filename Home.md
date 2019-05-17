@@ -31,20 +31,126 @@ Welcome to the twE105-sebas-hugo wiki!
   En este programa se han implementado un gran número de fuciones, de las cuales se explicaran las mas importantes que son:
 ####  1. Vector unitario y distancias:
  Estas funciones permiten calcular el modulo de la distancia entre dos puntos seleccionados por el usuario. 
+```
+float vectorunitario1 (punto q1, punto p)
+{
+	float V1[2], u11, u12;
+	int i;
+	u11 = p.x-q1.x;
+	u12 = p.y-q1.y;
+	V1[0]=u11;
+	V1[1]=u12;
+	for (i=0; i<2; i++){
+		printf (" %.2f\n", V1[i]);
+	}
+}
+```
+```
+float distancia1 (punto q1, punto p)
+{
+	float r1;
+	r1 = sqrt((p.x-q1.x)*(p.x-q1.x)+(p.y-q1.y)*(p.y-q1.y));
+	return r1;
+}
+```
 
-####  2. Vector de almacenamiento:
- Esta función le permite al usuario (en ciertos ejercicios) escoger el numero de cargas que desea.  
+####  2. Vector de almacenamiento y energía :
+ Esta función le permite al usuario (en ciertos ejercicios) escoger el numero de cargas que desea. Además nos permiter determinar el valor de la energía que generan estas cargas.
+```
+  float energia (punto p, punto q[30], int n, float Q[30])
+{
+	int i;
+	float k=9E9, V[30], U[30];
+	
+	for (i=0; i<n; i++)
+	{
+		V[i] = (k*Q[i])/(sqrt((p.x-q[i].x)*(p.x-q[i].x)+(p.y-q[i].y)*(p.y-q[i].y)));
+	}
+	
+	for (i=0; i<n; i++)
+	{
+		U[i] = (Q[i]*V[i])/2;
+	}
+	
+	for (i=0; i<n; i++)
+	{
+		printf ("Energia potencial producido por la carga q%i sobre el punto: %.2f J.\n", i+1, U[i]);
+	}
+	
+	float sum=0;
+	for (i=0; i<n; i++)
+	{
+		sum += U[i];
+	}
+	printf ("Energia total: %.2f J.\n", sum);
+}
+```
 
 ####  3. Circuitos:
- Esta formado por tres funciones cada una para cada ejercicio, cada circuito está hecho con matrices de dimensiones 21x65 y dependiendo del circuito resulve un ejercicio diferente.
+ Esta formado por tres funciones cada una para cada ejercicio, cada circuito está hecho con matrices de dimensiones 21x65 y dependiendo del circuito resulve un ejercicio diferente. 
+Ejemplo de una función (Circuito 3):
+``` 
+void Intro_circuito3 (char circuito3[R][C])
+{
+	int i,j;
+	float V,R1,R2,C1,I1,It,Q;
+	for (i=0; i<R; i++)
+	{
+		for (j=0; j<C; j++)
+		{
+			if(i==0 || i==R-1)
+			circuito3[i][j]='-';
+			
+			else if (j==0 || j==31 || j==C-1)
+			circuito3[i][j]='|';
+			
+			else 
+			circuito3[i][j]=' ';
+		}
+	}
+```
 
 ####  4. "CAMPO":
  Esta función calcula el valor total de campo magnetico producido por cuantas cargas quiera el usuario en un punto seleccionado.
+```
+float CAMPO (punto q1, punto q2, punto p, float Q1, float Q2)
+{
+	float E1, E2, E11, E12, E21, E22, k=9E9, u11, u12, u21, u22;
+	u11 = p.x-q1.x;
+	u12 = p.y-q1.y;
+	u21 = p.x-q2.x;
+	u22 = p.y-q2.y;
+	E11 = (((k*Q1)/(pow(sqrt((p.x-q1.x)*(p.x-q1.x)+(p.y-q1.y)*(p.y-q1.y)),2)))*u11)/(sqrt((p.x-q1.x)*(p.x-q1.x)+(p.y-q1.y)*(p.y-q1.y)));
+	E21 = (((k*Q2)/(pow(sqrt((p.x-q2.x)*(p.x-q2.x)+(p.y-q2.y)*(p.y-q2.y)),2)))*u21)/(sqrt((p.x-q2.x)*(p.x-q2.x)+(p.y-q2.y)*(p.y-q2.y)));
+	E12 = (((k*Q1)/(pow(sqrt((p.x-q1.x)*(p.x-q1.x)+(p.y-q1.y)*(p.y-q1.y)),2)))*u12)/(sqrt((p.x-q1.x)*(p.x-q1.x)+(p.y-q1.y)*(p.y-q1.y)));
+	E22 = (((k*Q2)/(pow(sqrt((p.x-q2.x)*(p.x-q2.x)+(p.y-q2.y)*(p.y-q2.y)),2)))*u22)/(sqrt((p.x-q2.x)*(p.x-q2.x)+(p.y-q2.y)*(p.y-q2.y)));
+	E1 = E11+E21;
+	printf ("La componente i del campo total es: %.2f\n", E1);
+	E2 = E12+E22;
+	printf ("La componente j del campo total es: %.2f\n", E2);
+	printf ("\nEl CAMPO ELECTRICO TOTAL producido por las dos cargas es:\n");
+	printf ("(%.2f i, %.2f j) N/C", E1, E2);
+}
+```
 
 ## * Ficheros:
+En este programa solo se utilizó un fichero, el cual es:
 
-
-
+####  1. "datostrabojo.txt":
+ Este fichero almacena todo el recorrido que realiza el usuario a lo largo del programa.
+Ejemplo de fichero:
+```
+	FILE *f;
+	
+do{
+	system ("cls");
+	
+	f = fopen("datostrabajo.txt", "w");
+	if (f==NULL){
+	printf ("No ha podido abrirse el fichero.\n");
+	return -1;
+	}
+```
 
 
 
