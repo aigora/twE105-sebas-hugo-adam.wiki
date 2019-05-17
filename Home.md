@@ -56,7 +56,16 @@ Primero el usuario debe de escoger la superficie que genera el campo(Esfera o Co
 
 ![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(14).png)
 
-##### 2. Opción de Distribución discreta y continua de cargas:
+##### 2. Opción Potencial Electrico:
+
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(16).png)
+
+
+Ejemplo de diferencia de potencial:
+
+En el debe introducir los siguientes valores: posición de las partículas y el lugar donde se calcula el potencial, el valor de las dos cargas 
+
+![](https://github.com/aigora/twE105-sebas-hugo-adam/blob/master/Images/2019-05-17%20(18).png)
 
 ## * Funciones utilizadas:
   En este programa se han implementado un gran número de fuciones, de las cuales se explicaran las mas importantes que son:
