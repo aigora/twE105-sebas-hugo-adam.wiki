@@ -1,6 +1,7 @@
 Welcome to the twE105-sebas-hugo wiki!
 ## *Explicación general del trabajo
- En este trabajo realizamos un programa que permite facilitar los cálculos de algunos de los temas de la asignatura de Física II, entre algunos de los temas de esta asignatura podemos encontrar Distribuciones discretas y continuas de cargas, Potencial eléctrico, Capacidad , Corriente eléctrica y circuitos.      
+ En este trabajo realizamos un programa que permite facilitar los cálculos de algunos de los temas de la asignatura de Física II, entre algunos de los temas de esta asignatura podemos encontrar Distribuciones discretas y continuas de cargas, Potencial eléctrico, Capacidad , Corriente eléctrica y circuitos.
+El trabajo se divide en cinco librerías: main.c, FUNCIONES.c, FUNCIONES.h, Circuitos.c y Circuitos.h. Todas ellas se encuentran en el proyecto Trabajo.dev.
 ## * Las funcionalidades de este programa.
  
 ###  1. Menú:
